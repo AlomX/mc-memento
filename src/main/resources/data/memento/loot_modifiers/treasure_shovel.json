@@ -1,0 +1,10 @@
+{
+  "type": "memento:treasure_shovel",
+  "chance": 0.25,
+  "conditions": [
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {}
+    }
+  ]
+}

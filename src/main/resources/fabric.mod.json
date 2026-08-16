@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": ["${author}"],
+  "license": "${license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.espi21.memento.fabric.FabricEntry"],
+    "client": ["com.espi21.memento.fabric.FabricClientEntry"]
+  },
+  "depends": {
+    "fabricloader": ">=${fabric_loader}",
+    "minecraft": ">=${minecraft}",
+    "java": ">=${java}"
+  }
+}

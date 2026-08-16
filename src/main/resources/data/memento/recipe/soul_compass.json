@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " e ",
+    "ece",
+    " e "
+  ],
+  "key": {
+    "e": "minecraft:echo_shard",
+    "c": "minecraft:compass"
+  },
+  "result": {
+    "id": "memento:soul_compass",
+    "count": 1
+  }
+}

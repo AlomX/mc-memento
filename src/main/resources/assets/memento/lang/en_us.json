@@ -1,0 +1,11 @@
+{
+  "item.memento.soul_compass": "Soul Follower",
+  "enchantment.memento.remembrance": "Remembrance",
+  "tooltip.memento.travelled": "Travelled %s",
+  "tooltip.memento.carriers": "Carried by %s people",
+  "tooltip.memento.made": "Made %s ago",
+  "tooltip.memento.died": "Its carrier died holding it",
+  "tooltip.memento.secret": "It knows where something is buried",
+  "commands.memento.treasure.success": "This tool now remembers a buried stash",
+  "commands.memento.treasure.nothing": "Hold a shovel or a pickaxe first"
+}
